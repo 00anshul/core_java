@@ -1,0 +1,15 @@
+package com.collections;
+
+public class Main {
+public static void main(String[] args) {
+	Student s1 = new Student(1, "Ram", "C.S.", 83);
+	
+	Student s2 = new Student(2, "Tom", "M.E.", 81);
+	
+	Student s3 = new Student(3, "Joe", "C.E.", 87);
+	
+	System.out.println(s1);
+	System.out.println(s2);
+	System.out.println(s3);
+}
+}

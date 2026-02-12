@@ -1,0 +1,20 @@
+package collections;
+
+import java.util.ArrayList;
+import java.util.ListIterator;
+public class search {
+	public static void main(String[] args) {
+		ArrayList <studemt> s= new ArrayList <>();
+		s.add(new studemt (101,"ram"));
+		s.add(new studemt (102,"vram"));
+		
+
+		ListIterator l = s.listIterator();
+		while(l.hasNext()) {
+			studemt st = (studemt)l.next(); 
+			if(st.sid==101) {
+				System.out.println("101 present");
+			}
+		}
+}
+}

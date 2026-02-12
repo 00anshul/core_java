@@ -1,0 +1,18 @@
+package exceptionhandling;
+
+public class exampl2 {
+public static void main(String[] args) {
+	int [] arr = {1,2,3};
+	try {
+		System.out.println(arr[4]);
+		}
+		catch(ArrayIndexOutOfBoundsException d){
+			System.out.println("handled");
+		}
+	
+	finally {
+		System.out.println("final");
+	}
+	System.out.println("close");
+}
+}
